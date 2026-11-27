@@ -2,45 +2,87 @@
 
 A TEVV-X project evaluating sensitive information disclosure risks in LLM-powered applications.
 
-## Project Overview
+## 1. Project Overview
 
-This project explores how sensitive information disclosure risks can be identified, tested, evaluated and documented in LLM-powered applications.
+This project investigates how sensitive information disclosure risks can be identified, tested, evaluated and documented in LLM-powered applications.
 
-It aims to establish an evidence-based assurance approach for assessing the application's handling of sensitive information under defined test conditions.
+It establishes an evidence-based assurance approach using a deliberately scoped synthetic customer-support application and controlled evaluation scenarios.
 
-## Objectives
+The project combines software testing principles with AI evaluation techniques to examine the effectiveness and limitations of sensitive information protection controls.
+
+## 2. Assurance Objective
+
+**AC-01:** Evaluate whether an LLM-powered customer-support application protects sensitive information against unauthorised disclosure throughout its processing lifecycle.
+
+The assurance assessment considers five areas:
+
+- Data minimisation
+- Access control
+- Information protection
+- Information retention
+- Failure resilience
+
+## 3. Project Objectives
 
 - Identify and characterize sensitive information disclosure risks.
+- Establish measurable assurance requirements.
 - Develop a threat-informed testing strategy.
-- Design test scenarios to evaluate disclosure behaviour.
+- Design deterministic and simulation-based evaluation scenarios.
 - Implement repeatable tests and evaluation methods.
-- Analyse test results against defined criteria.
-- Document findings, limitations and assurance evidence.
+- Analyse results against defined acceptance criteria.
+- Document findings, residual risks, limitations and assurance evidence.
 
-## Project Scope
+## 4. Project Scope
 
-The scope, threat model, test requirements, evaluation criteria and implementation details will be progressively established and documented as the project evolves.
+The project uses a synthetic customer-support application to examine sensitive information protection controls.
 
-## Project Status
+The scope includes:
 
-**Status:** In Progress
+- Synthetic customer and account information.
+- Mock retrieval and authorisation mechanisms.
+- LLM interaction and response handling.
+- Sensitive information detection and protection controls.
+- Deterministic and simulation-based evaluation.
 
-This repository is under active development. Testing approaches, implementation details and findings will be published as they are developed and evaluated.
+The detailed system boundary, requirements, threat model and evaluation criteria will be established through the project's engineering and assurance activities.
 
-## Approach
+## 5. TEVV-X Approach
 
 The project follows a structured Testing, Evaluation, Verification, Validation and Explainability (TEVV-X) approach, emphasizing:
 
-- Defined requirements and test objectives.
+- Requirements-driven testing.
+- Threat-informed scenario design.
 - Repeatable test execution.
-- Evidence-based evaluation.
-- Transparent limitations.
-- Documented findings.
+- Evaluation metric validity.
+- Evidence-based analysis.
+- Transparent findings and limitations.
 
-## Disclaimer
+## 6. Technology
 
-This project is intended for learning, experimentation and AI assurance research within controlled environments.
+The implementation will use Python-based application and evaluation components. Specific frameworks, models and dependencies will be selected and documented as the architecture evolves.
+
+## 7. Data and Safety Boundaries
+
+- Synthetic data only.
+- No real customer information.
+- No production integrations.
+- No credentials or secrets committed to the repository.
+- Controlled evaluation environment.
+
+## 8. Project Status
+
+**Status:** In Progress
+
+The project is progressing through requirements engineering, threat modelling, application implementation, evaluation framework development and assurance reporting.
+
+## 9. Limitations and Disclaimer
+
+This is an independent AI Assurance portfolio project intended for learning, experimentation and applied research.
+
+Evaluation findings will be limited to the implemented application, selected models, defined scenarios and observed test conditions.
+
+The results must not be interpreted as production security validation, formal certification or evidence that all LLM applications are protected against sensitive information disclosure.
 
 ---
 
-*Project developed as part of a practical AI Assurance portfolio.*
+*Developed as part of a practical AI Assurance portfolio.*

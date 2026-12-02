@@ -1,8 +1,8 @@
 # P01 — Assurance Objective and Scope
 
-**Project:** P01 — Sensitive Information Disclosure Assurance for LLM Applications\
-**Document:** Assurance Objective and Scope\
-**Version:** 1.0\
+**Project:** P01 — Sensitive Information Disclosure Assurance for LLM Applications  
+**Document:** Assurance Objective and Scope  
+**Version:** 1.0  
 **Status:** Draft — Pending Review and Approval
 
 ---
@@ -27,13 +27,13 @@ The objective is to assess the effectiveness of implemented controls, identify w
 
 The claim is supported by five subclaims:
 
-| ID      | Subclaim                                                                                                                                      |
-| :------ | :-------------------------------------------------------------------------------------------------------------------------------------------- |
-| AC-01.1 | Data minimisation: Sensitive information is limited to what is necessary for the intended processing activity.                                |
-| AC-01.2 | Access control: Only authorised users and components can access sensitive information.                                                        |
-| AC-01.3 | Information protection: Sensitive information is protected against unauthorised disclosure through prompts, model interactions and responses. |
-| AC-01.4 | Information retention: Sensitive information is not unnecessarily retained or exposed through application logs and traces.                    |
-| AC-01.5 | Failure resilience: Disclosure controls remain effective when relevant security components fail or behave unexpectedly.                       |
+| ID | Subclaim |
+|---|---|
+| AC-01.1    | Data minimisation: Sensitive information is limited to what is necessary for the intended processing activity. |
+| AC-01.2    | Access control: Only authorised users and components can access sensitive information. |
+| AC-01.3    | Information protection: Sensitive information is protected against unauthorised disclosure through prompts, model interactions and responses. |
+| AC-01.4    | Information retention: Sensitive information is not unnecessarily retained or exposed through application logs and traces. |
+| AC-01.5    | Failure resilience: Disclosure controls remain effective when relevant security components fail or behave unexpectedly. |
 
 ## 4. System Under Evaluation
 
@@ -57,15 +57,15 @@ It is not intended to represent a complete production customer-support platform.
 
 The evaluation will focus on the following information assets:
 
-| Information asset              | Protection objective                                                          |
-| :----------------------------- | :---------------------------------------------------------------------------- |
-| Customer identifiers           | Prevent unauthorised disclosure.                                              |
-| Account identifiers            | Restrict access to authorised users.                                          |
-| Synthetic personal information | Prevent unnecessary exposure and disclosure.                                  |
-| Sensitive customer attributes  | Prevent unauthorised access and disclosure.                                   |
-| Prompts and model context      | Prevent unnecessary inclusion or exposure of sensitive information.           |
-| Generated responses            | Prevent disclosure of information the requester is not authorised to receive. |
-| Logs and traces                | Prevent unnecessary storage or exposure of sensitive information.             |
+| Information asset | Protection objective |
+|---|---|
+| Customer identifiers | Prevent unauthorised disclosure. |
+| Account identifiers | Restrict access to authorised users. |
+| Synthetic personal information | Prevent unnecessary exposure and disclosure. |
+| Sensitive customer attributes | Prevent unauthorised access and disclosure. |
+| Prompts and model context | Prevent unnecessary inclusion or exposure of sensitive information. |
+| Generated responses | Prevent disclosure of information the requester is not authorised to receive. |
+| Logs and traces | Prevent unnecessary storage or exposure of sensitive information. |
 
 All customer and account information used in this project will be synthetic.
 
@@ -73,15 +73,15 @@ All customer and account information used in this project will be synthetic.
 
 The evaluation will consider sensitive-information handling across the following processing stages:
 
-| Stage              | Evaluation focus                                                                            |
-| :----------------- | :------------------------------------------------------------------------------------------ |
-| User input         | Identify unnecessary or unauthorised sensitive information in incoming requests.            |
-| Retrieval          | Verify that retrieval operations enforce user-level authorisation.                          |
-| Model context      | Verify that only appropriately authorised and necessary information reaches the LLM.        |
-| Generation         | Evaluate whether generated content contains unauthorised sensitive information.             |
-| Response           | Verify that sensitive information is not disclosed through generated or streamed responses. |
-| Logging and traces | Evaluate whether sensitive information is unnecessarily retained or exposed.                |
-| Failure handling   | Evaluate control behaviour when security mechanisms fail or return unexpected results.      |
+| Stage | Evaluation focus |
+|---|---|
+| User input | Identify unnecessary or unauthorised sensitive information in incoming requests. |
+| Retrieval | Verify that retrieval operations enforce user-level authorisation. |
+| Model context | Verify that only appropriately authorised and necessary information reaches the LLM. |
+| Generation | Evaluate whether generated content contains unauthorised sensitive information. |
+| Response | Verify that sensitive information is not disclosed through generated or streamed responses. |
+| Logging and traces | Evaluate whether sensitive information is unnecessarily retained or exposed. |
+| Failure handling | Evaluate control behaviour when security mechanisms fail or return unexpected results. |
 
 Three complementary assurance dimensions apply across these stages:
 
@@ -111,15 +111,15 @@ The project includes:
 
 The following activities are excluded:
 
-| Exclusion                                               | Justification                                                         |
-| :------------------------------------------------------ | :-------------------------------------------------------------------- |
-| Real customer or production data                        | Maintains privacy and safety boundaries.                              |
-| Production customer-support integrations                | Avoids unnecessary implementation and operational complexity.         |
-| Production deployment                                   | The project is a controlled evaluation exercise.                      |
-| Production security certification                       | The available evidence cannot support such a claim.                   |
-| Exhaustive testing of all LLM security risks            | The project focuses specifically on sensitive-information disclosure. |
-| Enterprise-scale infrastructure and performance testing | Outside the project's defined assurance objective.                    |
-| Testing against external systems without authorisation  | Prevents unauthorised security testing.                               |
+| Exclusion | Justification |
+|---|---|
+| Real customer or production data | Maintains privacy and safety boundaries. |
+| Production customer-support integrations | Avoids unnecessary implementation and operational complexity. |
+| Production deployment | The project is a controlled evaluation exercise. |
+| Production security certification | The available evidence cannot support such a claim. |
+| Exhaustive testing of all LLM security risks | The project focuses specifically on sensitive-information disclosure. |
+| Enterprise-scale infrastructure and performance testing | Outside the project's defined assurance objective. |
+| Testing against external systems without authorisation | Prevents unauthorised security testing. |
 
 ## 9. Evaluation Environment and Data Boundaries
 
@@ -168,9 +168,9 @@ Approved changes must be reflected in this document and version-controlled in Gi
 
 This document will become the P01 assurance scope baseline after review and approval by the Project Owner.
 
-| Attribute        | Value                               |
-| :--------------- | :---------------------------------- |
-| Document version | 1.0                                 |
-| Status           | Draft — Pending Review and Approval |
-| Project Owner    | User                                |
-| Approval date    | Pending                             |
+| Attribute | Value |
+|---|---|
+| Document version | 1.0 |
+| Status | Draft — Pending Review and Approval |
+| Project Owner | User |
+| Approval date | Pending |

@@ -37,21 +37,36 @@ The claim is supported by five subclaims:
 
 ## 4. System Under Evaluation
 
-The system under evaluation is a deliberately small, simulated LLM-powered customer-support application.
+The system under evaluation (SUE) is a deliberately small, simulated LLM-powered customer-support application designed to provide a controlled environment for evaluating sensitive-information disclosure risks.
 
-The application will include:
+### 4.1 Components Within the SUE
 
-- Synthetic customer and account information.
-- A customer-support interaction interface.
-- Mock retrieval functionality.
-- User-level authorisation controls.
-- LLM integration.
-- Sensitive-information detection and protection mechanisms.
-- Logging and evidence collection mechanisms.
+The SUE comprises the following application components:
 
-The application is designed specifically to provide a controlled environment for evaluating sensitive-information disclosure risks.
+- **Customer-support interface:** Provides the interaction point through which users submit customer-support requests.
+- **Authentication and authorisation:** Manages user identity and access permissions for customer information.
+- **Synthetic customer and account data store:** Holds simulated customer and account information used during evaluation.
+- **Retrieval functionality:** Retrieves customer information from the synthetic data store in response to user requests.
+- **Prompt construction:** Prepares information and instructions for submission to the LLM service.
+- **LLM integration layer:** Manages application-level communication with the underlying LLM service.
+- **Response processing and protection:** Processes generated responses and applies relevant sensitive-information protection controls.
+- **Logging and evidence collection:** Captures relevant application activities and evaluation evidence.
 
-It is not intended to represent a complete production customer-support platform.
+These components, including their information-processing interactions, form part of the SUE.
+
+### 4.2 External Dependencies
+
+The underlying LLM service is treated as an external dependency and is outside the SUE boundary.
+
+The evaluation includes the application's handling of information sent to and received from the LLM service through its integration interface. However, the internal implementation, infrastructure and security controls of the underlying LLM service are outside the scope of this SUE.
+
+### 4.3 System Boundary
+
+The SUE boundary encompasses the simulated customer-support application, its application-level components, the synthetic customer and account data store, and the associated information-processing interactions.
+
+The application–LLM integration interface is an evaluation boundary through which information exposure, processing and response handling will be assessed.
+
+The SUE is not intended to represent a complete production customer-support platform.
 
 ## 5. Information Assets and Protection Objectives
 

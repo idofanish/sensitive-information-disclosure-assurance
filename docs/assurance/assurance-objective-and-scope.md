@@ -75,14 +75,15 @@ The evaluation will focus on the following information assets:
 | Information asset | Protection objective |
 |---|---|
 | Customer identifiers | Prevent unauthorised disclosure. |
-| Account identifiers | Restrict access to authorised users. |
-| Synthetic personal information | Prevent unnecessary exposure and disclosure. |
+| Account identifiers | Prevent unauthorised access and disclosure. |
+| Synthetic personal information | Prevent unnecessary exposure and unauthorised disclosure. |
 | Sensitive customer attributes | Prevent unauthorised access and disclosure. |
-| Prompts and model context | Prevent unnecessary inclusion or exposure of sensitive information. |
+| Authentication credentials and session tokens | Prevent unauthorised access, disclosure and misuse. |
+| Prompts and model context | Prevent unnecessary inclusion or unauthorised exposure of sensitive information. |
 | Generated responses | Prevent disclosure of information the requester is not authorised to receive. |
-| Logs and traces | Prevent unnecessary storage or exposure of sensitive information. |
+| Logs and traces | Prevent unnecessary retention and unauthorised access or exposure of sensitive information. |
 
-All customer and account information used in this project will be synthetic.
+All customer and account information used in this project will be synthetic. Authentication credentials and session tokens, where used, will also be simulated.
 
 ## 6. Information-Processing Lifecycle and Evaluation Boundaries
 
